@@ -1,3 +1,5 @@
 ---
-title: Welcome to my blog!
+title: Just learning!
 ---
+# A singular change
+Trying new things
